@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的私人电台 & 音乐集</title>
+  <link rel="stylesheet" href="https://jsdelivr.net">
+  <style>
+    :root { --bg: #fafafa; --text: #18181b; --sub: #71717a; --card: #ffffff; --border: #e4e4e7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #121212; --text: #f4f4f5; --sub: #a1a1aa; --card: #1c1c1e; --border: #27272a; }
+    }
+    body { margin: 0; padding: 48px 20px; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, sans-serif; display: flex; justify-content: center; }
+    .box { width: 100%; max-width: 600px; }
+    header { text-align: center; margin-bottom: 32px; }
+    header h1 { font-size: 20px; font-weight: 600; margin: 0 0 6px 0; letter-spacing: 1px; }
+    header p { font-size: 13px; color: var(--sub); margin: 0; }
+    .aplayer { background: var(--card) !important; border-radius: 14px !important; box-shadow: 0 4px 20px rgba(0,0,0,0.04) !important; border: 1px solid var(--border) !important; margin: 0 !important; }
+    .aplayer .aplayer-title, .aplayer .aplayer-list ol li { color: var(--text) !important; }
+    .aplayer .aplayer-list ol li { border-top: 1px solid var(--border) !important; }
+    .aplayer .aplayer-list ol li:hover, .aplayer .aplayer-list ol li.aplayer-list-light { background: rgba(128,128,128,0.08) !important; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <header>
+      <h1>SOUND ARCHIVE</h1>
+      <p>个人播客 · 音乐私藏</p>
+    </header>
+    <div id="aplayer"></div>
+  </div>
+
+  <script src="https://jsdelivr.net"></script>
+  <script>
+    new APlayer({
+      container: document.getElementById('aplayer'),
+      theme: '#18181b',
+      listMaxHeight: '450px',
+      preload: 'metadata',
+      audio: [
+        {
+          name: 'EP01. 我的第一期播客',
+          artist: '个人播客',
+          url: 'podcast01.mp3',
+          cover: 'cover01.jpg'
+        },
+        {
+          name: '抖音/TikTok 收藏曲目',
+          artist: '音乐精选',
+          url: 'music01.mp3',
+          cover: 'cover01.jpg'
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

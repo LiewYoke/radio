@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>我的私人电台 & 音乐集</title>
-  <link rel="stylesheet" href="https://jsdelivr.net">
+  <!-- 更换为国内极速稳定的 CDN 节点 -->
+  <link rel="stylesheet" href="https://bootcdn.net">
   <style>
     :root { --bg: #fafafa; --text: #18181b; --sub: #71717a; --card: #ffffff; --border: #e4e4e7; }
     @media (prefers-color-scheme: dark) {
@@ -30,7 +31,8 @@
     <div id="aplayer"></div>
   </div>
 
-  <script src="https://jsdelivr.net"></script>
+  <!-- 更换为国内极速稳定的 CDN 节点 -->
+  <script src="https://bootcdn.net"></script>
   <script>
     new APlayer({
       container: document.getElementById('aplayer'),
@@ -39,16 +41,10 @@
       preload: 'metadata',
       audio: [
         {
-          name: 'EP01. 我的第一期播客',
-          artist: '个人播客',
-          url: 'podcast01.mp3',
-          cover: 'cover01.jpg'
-        },
-        {
-          name: '抖音/TikTok 收藏曲目',
-          artist: '音乐精选',
+          name: '祝我幸福',
+          artist: '杨乃文',
           url: 'music01.mp3',
-          cover: 'cover01.jpg'
+          cover: 'phpeRGE9M.jpg'
         }
       ]
     });
